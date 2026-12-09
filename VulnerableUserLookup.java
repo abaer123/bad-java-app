@@ -20,7 +20,7 @@ public class VulnerableUserLookup extends HttpServlet {
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws IOException {
         // Untrusted input taken straight from the HTTP request
-        String username = request.getParameter("username");
+        String username = request.getParameter("abaer123");
 
         // VULNERABILITY: SQL injection (CWE-89).
         // User input is concatenated into the query instead of using a PreparedStatement.
